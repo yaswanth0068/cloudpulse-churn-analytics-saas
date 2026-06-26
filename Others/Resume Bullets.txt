@@ -1,0 +1,16 @@
+CloudPulse Churn Intelligence | Python • SQL • Power BI • scikit-learn
+
+- Built end-to-end churn analytics system on 7,000+ SaaS customer records —
+  identifying $139K/month MRR at risk across contract and tenure segments
+
+- Engineered 7 SQL queries (CTEs, window functions, aggregations) to answer
+  retention business questions including an at-risk customer hit list
+
+- Trained Random Forest classifier achieving ROC-AUC 0.84, capturing 75% of
+  churners to support proactive retention targeting
+
+- Designed 2-page Power BI executive dashboard with DAX measures, conditional
+  formatting, and slicers for contract, service type, and tenure filtering
+
+- Delivered Excel stakeholder summary with pivot-style segment breakdown and
+  conditional highlighting for 1,000+ high-risk accounts

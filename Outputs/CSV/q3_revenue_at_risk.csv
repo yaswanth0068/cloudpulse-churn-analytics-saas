@@ -1,0 +1,11 @@
+Contract,tenure_band,total_customers,churned_customers,total_mrr,mrr_at_risk,pct_mrr_at_risk
+Month-to-month,0-1 Year,1994,1024,116086.5,68301.45,58.84
+Month-to-month,2-4 Years,802,264,60904.05,22557.0,37.04
+Month-to-month,1-2 Years,737,278,51081.15,21980.3,43.03
+Month-to-month,4+ Years,342,89,29222.45,8008.35,27.4
+One year,4+ Years,634,82,50443.3,7842.95,15.55
+One year,2-4 Years,518,55,32093.3,4521.35,14.09
+Two year,4+ Years,1263,42,85897.95,3781.15,4.4
+One year,1-2 Years,197,16,8841.1,1101.35,12.46
+One year,0-1 Year,124,13,4438.9,652.8,14.71
+Two year,2-4 Years,274,6,12095.95,384.15,3.18

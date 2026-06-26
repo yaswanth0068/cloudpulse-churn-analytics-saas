@@ -1,0 +1,27 @@
+Q: Walk me through your project.
+
+> "I built a churn analytics system for a fictional SaaS company called CloudPulse using the IBM Telco dataset. I cleaned the data in Python, wrote 7 SQL queries to answer specific retention questions, built a Random Forest model that hit 0.84 AUC, and put everything into a two-page Power BI dashboard — one for executives, one for the retention ops team. The biggest finding was that month-to-month customers in their first year account for nearly 59% of MRR at risk, and customers without TechSupport churn at twice the rate of those with it."
+
+---
+
+Q: Why Random Forest? Why not logistic regression?
+
+> "I chose Random Forest because it handles the mix of categorical and numerical features well without needing extensive scaling, and it gives feature importance scores which are directly useful for the business — I can tell a product manager exactly which features drive churn. I also used class_weight='balanced' to handle the 73/27 class imbalance without oversampling. Logistic regression would have been a good baseline — that's something I'd add if extending the project."
+
+---
+
+Q: Your churned precision is only 54% — isn't that low?
+
+> "That's a deliberate tradeoff. In a retention context, a false negative — missing a customer who churns — costs the business real revenue. A false positive just means sending an unnecessary retention email. So I optimized for recall over precision on the churn class. The 0.84 AUC shows the model is genuinely separating churners from non-churners — the 54% precision is a threshold effect I could tune up by raising the classification cutoff if the business wanted fewer but higher-confidence alerts."
+
+---
+
+Q: What would you do differently or add next?
+
+> "Three things. First, I'd add cohort analysis — track monthly retention curves to see if churn is getting better or worse over time. Second, I'd build a Streamlit app so the retention team could look up any customer ID and get their churn probability without opening Python. Third, I'd bring in usage data like support ticket count or login frequency — behavioral signals that would likely improve the model significantly."
+
+---
+
+Q: How did you handle class imbalance?
+
+> "The dataset was 73% retained, 27% churned. I used class_weight='balanced' in the Random Forest, which internally upweights the minority class during training. I also used stratify=y in the train/test split to ensure both sets had the same churn ratio. An alternative I considered was SMOTE, but for this dataset size balanced weights were sufficient given the AUC result."

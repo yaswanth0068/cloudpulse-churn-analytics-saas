@@ -1,0 +1,6 @@
+feature,churn_with,churn_without
+TechSupport,15.17,31.19
+OnlineSecurity,14.61,31.33
+OnlineBackup,21.53,29.17
+DeviceProtection,22.5,28.65
+StreamingTV,30.07,24.33

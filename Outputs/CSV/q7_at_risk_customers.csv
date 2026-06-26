@@ -1,0 +1,26 @@
+customerID,Contract,tenure,tenure_band,MonthlyCharges,TotalCharges,InternetService,TechSupport,OnlineSecurity,Churn,priority_rank
+5760-IFJOZ,Month-to-month,3,0-1 Year,107.95,313.6,Fiber optic,0,0,0,1
+2027-FECZV,Month-to-month,12,0-1 Year,106.7,1253.9,Fiber optic,0,0,1,2
+1400-MMYXY,Month-to-month,3,0-1 Year,105.9,334.65,Fiber optic,0,0,1,3
+3389-YGYAI,Month-to-month,8,0-1 Year,105.5,829.55,Fiber optic,0,0,1,4
+5052-PNLOS,Month-to-month,3,0-1 Year,105.35,323.25,Fiber optic,0,0,1,5
+6734-GMPVK,Month-to-month,5,0-1 Year,105.3,550.6,Fiber optic,0,0,0,6
+7145-FEJWU,Month-to-month,12,0-1 Year,105.3,1275.65,Fiber optic,0,0,0,6
+4587-VVTOX,Month-to-month,6,0-1 Year,105.3,545.2,Fiber optic,0,0,1,6
+6496-SLWHQ,Month-to-month,3,0-1 Year,105.0,294.45,Fiber optic,0,0,1,9
+2369-UAPKZ,Month-to-month,5,0-1 Year,104.1,541.9,Fiber optic,0,0,1,10
+9547-ITEFG,Month-to-month,9,0-1 Year,102.6,897.75,Fiber optic,0,0,0,11
+1465-VINDH,Month-to-month,10,0-1 Year,102.1,1068.85,Fiber optic,0,0,1,12
+6688-UZPWD,Month-to-month,11,0-1 Year,102.0,1145.35,Fiber optic,0,0,1,13
+8884-ADFVN,Month-to-month,7,0-1 Year,101.95,700.85,Fiber optic,0,0,1,14
+0702-PGIBZ,Month-to-month,4,0-1 Year,101.7,364.55,Fiber optic,0,0,1,15
+5299-SJCZT,Month-to-month,3,0-1 Year,101.55,298.35,Fiber optic,0,0,1,16
+5419-JPRRN,Month-to-month,1,0-1 Year,101.45,101.45,Fiber optic,0,0,1,17
+3902-FOIGH,Month-to-month,12,0-1 Year,101.35,1218.55,Fiber optic,0,0,1,18
+7234-FECYN,Month-to-month,8,0-1 Year,101.35,780.5,Fiber optic,0,0,1,18
+0880-TKATG,Month-to-month,4,0-1 Year,101.15,385.9,Fiber optic,0,0,1,20
+0302-JOIVN,Month-to-month,8,0-1 Year,101.15,842.9,Fiber optic,0,0,1,20
+6023-YEBUP,Month-to-month,3,0-1 Year,100.95,329.95,Fiber optic,0,0,1,22
+6326-MTTXK,Month-to-month,8,0-1 Year,100.85,819.55,Fiber optic,0,0,1,23
+7216-EWTRS,Month-to-month,1,0-1 Year,100.8,100.8,Fiber optic,0,0,1,24
+4078-SAYYN,Month-to-month,11,0-1 Year,100.75,1129.75,Fiber optic,0,0,1,25

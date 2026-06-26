@@ -1,0 +1,5 @@
+tenure_band,total_customers,churned,churn_rate_pct,avg_monthly_charges
+0-1 Year,2186,1037,47.44,56.1
+1-2 Years,1024,294,28.71,61.36
+2-4 Years,1594,325,20.39,65.93
+4+ Years,2239,213,9.51,73.95

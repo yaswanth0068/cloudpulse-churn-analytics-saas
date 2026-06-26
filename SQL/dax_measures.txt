@@ -1,0 +1,40 @@
+-- 1. Total Customers
+Total Customers = COUNTROWS(customers)
+
+-- 2. Total Churned
+Total Churned = SUM(customers[Churn])
+
+-- 3. Churn Rate %
+Churn Rate % = 
+DIVIDE(
+    SUM(customers[Churn]),
+    COUNTROWS(customers),
+    0
+)
+
+-- 4. Monthly Revenue (MRR)
+Total MRR = SUM(customers[MonthlyCharges])
+
+-- 5. MRR at Risk (churned customers' monthly charges)
+MRR at Risk = 
+CALCULATE(
+    SUM(customers[MonthlyCharges]),
+    customers[Churn] = 1
+)
+
+-- 6. MRR at Risk %
+MRR at Risk % = 
+DIVIDE([MRR at Risk], [Total MRR], 0)
+
+-- 7. Avg Monthly Charge
+Avg Monthly Charge = AVERAGE(customers[MonthlyCharges])
+
+-- 8. Avg Tenure (months)
+Avg Tenure = AVERAGE(customers[tenure])
+
+-- 9. High Risk Customers (churn_probability > 0.70)
+High Risk Count = 
+CALCULATE(
+    COUNTROWS(predictions),
+    predictions[churn_probability] >= 0.70
+)
