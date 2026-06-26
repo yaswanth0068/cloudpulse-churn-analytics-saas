@@ -54,7 +54,7 @@ Project_1/
 
 ## How to Run
 ```bash
-git clone https://github.com/yaswanth0068/cloudpulse-churn-analytics
+git clone https://github.com/yaswanth0068/cloudpulse-churn-analytics-saas
 cd cloudpulse-churn-analytics
 pip install -r requirements.txt
 jupyter notebook
